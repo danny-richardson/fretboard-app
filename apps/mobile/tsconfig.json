@@ -1,0 +1,9 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@fretboard/types": ["../../packages/types/src/index.ts"]
+    }
+  }
+}

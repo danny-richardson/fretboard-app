@@ -1,0 +1,26 @@
+{
+  "name": "api",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@fretboard/db": "workspace:*",
+    "@fretboard/types": "workspace:*",
+    "@hono/node-server": "^1.19.11",
+    "@supabase/supabase-js": "^2.49.4",
+    "cheerio": "^1.2.0",
+    "drizzle-orm": "^0.41.0",
+    "hono": "^4.7.7",
+    "postgres": "^3.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
